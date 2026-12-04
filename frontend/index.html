@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phishing Guard | Security Console</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+    <div class="brand"><div class="brandmark">✦</div><div><b>PHISHING GUARD</b><small>SECURITY CONSOLE</small></div></div>
+    <div class="navlabel">WORKSPACE</div>
+<a class="nav active" href="#overview">▦ <span>Overview</span></a>
+<a class="nav" href="#activity">◷ <span>URL activity</span></a>
+<a class="nav" href="#lists">◈ <span>Allow & block lists</span></a>
+<a class="nav" href="#reports">⚑ <span>Staff reports</span></a>
+<div class="sidebottom"><span class="pulse"></span> API operational <small>LOCAL INSTANCE</small></div>
+  </aside>
+  <main class="main">
+    <header><div><div class="eyebrow">SECURITY / OVERVIEW</div><h1>Security overview</h1><p class="muted">Monitor URL verdicts and protect your team's browsing.</p></div><div class="header-right"><span class="status"><i></i> System online</span><button class="iconbtn" id="refresh">↻</button></div></header>
+    <section class="hero"><div><div class="eyebrow light">THREAT MONITORING</div><h2>Stay ahead of suspicious links.</h2><p>Inspect a URL, review the reasons, and keep your team informed.</p></div><div class="heroicon">⬡</div></section>
+  <section class="metrics">
+<article class="metric"><div class="metric-top">TOTAL CHECKS <span>↗</span></div><strong id="total">—</strong><small>Recorded URL verdicts</small></article>
+<article class="metric"><div class="metric-top">PHISHING FLAGGED <span class="red">●</span></div><strong id="phishing">—</strong><small>URLs classified as phishing</small></article>
+<article class="metric"><div class="metric-top">LEGITIMATE <span class="green">●</span></div><strong id="legitimate">—</strong><small>URLs classified as legitimate</small></article>
+<article class="metric"><div class="metric-top">MODEL VERSION <span>⌁</span></div><strong class="version" id="version">0.1.0</strong><small>Baseline classifier</small></article>
+</section>
+<section class="panel checker"><div class="panelhead"><div><h3>Quick URL inspection</h3><p class="muted">Check a URL without opening it.</p></div><span class="tag">URL INTELLIGENCE</span></div>
+<form id="checkForm"><input id="urlInput" type="url" placeholder="https://example.com/login" required><button class="primary">Analyze URL <span>→</span></button></form>
+<div id="checkResult" class="result hidden" aria-live="polite"></div>
+</section>
+<section class="columns">
+<section class="panel" id="activity"><div class="panelhead"><div><h3>Recent activity</h3><p class="muted">Latest URL inspection events</p></div><button class="textbtn" id="viewAll">Refresh ↗</button></div><div class="tablewrap"><table><thead><tr><th>URL</th><th>VERDICT</th><th>TIME</th></tr></thead><tbody id="verdictRows"><tr><td colspan="3" class="empty">No verdicts yet. Inspect a URL to begin.</td></tr></tbody></table></div></section>
+<section class="panel" id="lists"><div class="panelhead"><div><h3>Domain lists</h3><p class="muted">Administrator overrides</p></div></div>
+ <form id="listForm" class="listform"><input id="domainInput" placeholder="example.com" required><select id="listType"><option value="allow">Allow</option><option value="block">Block</option></select><button class="primary small">Add</button></form>
+<div id="listRows" class="listrows"></div>
+</section>
+</section>
+<section class="panel" id="reports"><div class="panelhead"><div><h3>Staff false-positive reports</h3><p class="muted">Review URLs reported by staff</p></div></div><div id="reportRows" class="reports empty">No reports submitted.</div></section>
+<footer>PHISHING GUARD <span>URL-only baseline · Not a guarantee of safety</span></footer>
+</main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>

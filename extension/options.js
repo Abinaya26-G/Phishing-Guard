@@ -1,0 +1,1 @@
+const ids=["apiBase","apiKey"];chrome.storage.sync.get(ids).then(v=>ids.forEach(id=>{if(v[id])document.getElementById(id).value=v[id]}));document.getElementById("save").addEventListener("click",async()=>{const v={};ids.forEach(id=>v[id]=document.getElementById(id).value.trim());await chrome.storage.sync.set(v);document.getElementById("status").textContent="Settings saved.";});

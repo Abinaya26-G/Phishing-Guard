@@ -1,0 +1,12 @@
+services:
+  phishing-guard:
+  build: ./backend
+  ports:
+    - "8000:8000"
+  environment:
+PHISHING_GUARD_API_KEY: ${PHISHING_GUARD_API_KEY:-dev-change-me}
+    volumes:
+    - pg_data:/app/data
+restart: unless-stopped
+volumes:
+  pg_data:

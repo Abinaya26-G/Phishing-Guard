@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Guard",
+  "version": "0.1.0",
+  "description": "Checks clicked HTTP and HTTPS links with your Phishing Guard API.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "options_page": "options.html"
+}
