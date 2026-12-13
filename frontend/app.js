@@ -1,5 +1,5 @@
 const API = "";
-const KEY = "dev-change-me";
+const KEY = "PG-ZxqaDh0ScV9X0ED6RSYc1IP2_qU6giVLKnwOKMX4vFE";
 const headers = {"Content-Type":"application/json","X-API-Key":KEY};
 async function api(path, options={}) {
 const r = await fetch(API+path,{...options,headers:{...headers,...(options.headers||{})}});

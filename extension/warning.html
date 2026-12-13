@@ -1,1 +1,53 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phishing warning</title><link rel="stylesheet" href="warning.css"></head><body><main class="card"><div class="icon">!</div><div class="eyebrow">PHISHING GUARD · LINK PROTECTION</div><h1>Potentially dangerous link</h1><p class="sub">This URL was flagged by your organization's URL checker. Do not enter passwords or payment details.</p><div class="url" id="url"></div><h2>Why was this flagged?</h2><ul id="reasons"></ul><div class="actions"><button id="back">Go back to safety</button><button id="continue" class="secondary">Continue anyway</button></div><p class="fine">If you believe this is a mistake, contact your IT administrator and report the false positive.</p></main><script src="warning.js"></script></body></html>
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Phishing warning</title>
+  <link rel="stylesheet" href="warning.css">
+</head>
+
+<body>
+  <main class="card">
+
+    <div class="icon">!</div>
+
+    <div class="eyebrow">PHISHING GUARD · LINK PROTECTION</div>
+
+    <h1>Potentially dangerous link</h1>
+
+    <p class="sub">
+      This URL was flagged by your organization's URL checker.
+      Do not enter passwords or payment details.
+    </p>
+
+    <div class="url" id="url"></div>
+
+    <h2>Why was this flagged?</h2>
+
+    <ul id="reasons"></ul>
+
+    <div class="actions">
+      <button id="back">Go back to safety</button>
+
+      <button id="continue" class="secondary">
+        Continue anyway
+      </button>
+
+      <button id="report" class="secondary">
+        Report false positive
+      </button>
+    </div>
+
+    <p id="reportStatus" class="fine" aria-live="polite"></p>
+
+    <p class="fine">
+      If you believe this is a mistake, report it to your IT administrator.
+    </p>
+
+  </main>
+
+  <script src="warning.js"></script>
+</body>
+</html>

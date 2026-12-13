@@ -1,8 +1,8 @@
+.env
+.env.*
+!.env.example
+*.db
 __pycache__/
-*.py[cod]
+.pytest_cache/
 .venv/
 venv/
-.env
-*.db
-backend/data/*.joblib
-backend/data/urls.csv
